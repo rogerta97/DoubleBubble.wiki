@@ -10,14 +10,14 @@ Both players will be inside of a ring and random obstacles will be moving trough
 
 Those are simple, the players only can move in the 2D plane, but they are able to move and shoot to any direction, this will be the main mechanic of the game, shooting while moving is enabled.
 
-###Win or lose condition 
+### Win or lose condition 
 The player who ends up with all the lifes of the adversary wins the game, there are 3 different types of game: 
 
 * Sudden Death: each player just will have 1 life, the first to kill wins the game. No power-ups are enabled in this level. 
 * Better on 10: the first player to achieve 10 deaths wins the match. 
 * Time Trial: the player who kills more times in 5 minutes will win the match. 
 
-###Power Ups
+### Power Ups
 
 In order to make the game more exiting, some power ups will apear that will give extra buffs to the player:
 
